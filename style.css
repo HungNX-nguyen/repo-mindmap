@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    background: #000;
+    font-family: Inter, system-ui, Arial, sans-serif;
+    overflow: hidden;
+}
+
+svg {
+    width: 100vw;
+    height: 100vh;
+    touch-action: none;
+}
+
+.link {
+    fill: none;
+    stroke: #9ee7ff;
+    stroke-width: 2px;
+    opacity: 0.85;
+}
+
+.node rect {
+    rx: 14;
+    ry: 14;
+    cursor: pointer;
+    stroke-width: 2px;
+    filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.4));
+}
+
+.node.root rect {
+    fill: #c7d2fe;
+    stroke: #a5b4fc;
+}
+
+.node.level1 rect {
+    fill: #dbeafe;
+    stroke: #93c5fd;
+}
+
+.node.level2 rect {
+    fill: #bbf7d0;
+    stroke: #86efac;
+}
+
+.node.level3 rect {
+    fill: #a7f3d0;
+    stroke: #6ee7b7;
+}
+
+.node text {
+    font-size: 14px;
+    fill: #111;
+    font-weight: 500;
+    text-anchor: middle;
+    dominant-baseline: middle;
+    pointer-events: none;
+    white-space: pre-wrap;
+}
